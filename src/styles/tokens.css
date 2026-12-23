@@ -1,0 +1,27 @@
+:root {
+  --color-bg: #f5f7fd;
+  --color-surface: #ffffff;
+  --color-elevated: #eef1fb;
+  --color-text: #161a33;
+  --color-muted: #5b6280;
+  --color-accent: #3f4fd6;
+  --color-accent-hover: #3342b8;
+  --color-accent-soft: #e4e8fb;
+  --color-border: rgba(63, 79, 214, 0.16);
+  --color-danger: #c2413a;
+  --shadow-sm: 0 16px 36px rgba(22, 26, 51, 0.08);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --container: 1180px;
+  --header-height: 80px;
+  --font-sans: "Manrope", "Segoe UI", sans-serif;
+  --font-display: "Fraunces", "Times New Roman", serif;
+  --space-1: 0.5rem;
+  --space-2: 0.75rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 5rem;
+}

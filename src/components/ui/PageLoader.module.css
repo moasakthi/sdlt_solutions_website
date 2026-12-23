@@ -1,0 +1,7 @@
+.loader {
+  min-height: 50vh;
+  display: grid;
+  place-items: center;
+  color: var(--color-muted);
+  font-weight: 600;
+}

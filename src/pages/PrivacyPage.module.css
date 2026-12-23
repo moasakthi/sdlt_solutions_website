@@ -1,0 +1,6 @@
+.copy {
+  display: grid;
+  gap: 1rem;
+  max-width: 720px;
+  color: var(--color-muted);
+}

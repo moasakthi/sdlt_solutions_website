@@ -1,0 +1,39 @@
+.section {
+  padding: var(--space-7) 0;
+}
+
+.default {
+  background: var(--color-bg);
+}
+
+.surface {
+  background: var(--color-surface);
+}
+
+.navy {
+  background: var(--color-elevated);
+}
+
+.header {
+  max-width: 720px;
+  margin-bottom: var(--space-5);
+}
+
+.eyebrow {
+  margin-bottom: 0.7rem;
+  color: var(--color-accent);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: clamp(1.9rem, 3.4vw, 3rem);
+  line-height: 1.12;
+}
+
+.description {
+  margin-top: 0.9rem;
+  color: var(--color-muted);
+}

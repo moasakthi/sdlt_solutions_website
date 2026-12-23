@@ -1,0 +1,23 @@
+import { Outlet } from "react-router-dom";
+import { useScrollToTop } from "../../hooks/useScrollToTop";
+import { Footer } from "./Footer";
+import { Header } from "./Header";
+import styles from "./PageLayout.module.css";
+
+/** Shared chrome for every public page. */
+export function PageLayout() {
+  useScrollToTop();
+
+  return (
+    <div className={styles.layout}>
+      <a className="skip-link" href="#main-content">
+        Skip to content
+      </a>
+      <Header />
+      <main id="main-content" className={styles.main}>
+        <Outlet />
+      </main>
+      <Footer />
+    </div>
+  );
+}

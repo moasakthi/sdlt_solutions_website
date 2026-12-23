@@ -1,0 +1,38 @@
+.panel {
+  display: grid;
+  gap: 0.75rem;
+  min-height: 100%;
+  padding: 1.6rem;
+  background: var(--color-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.panel:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-accent);
+}
+
+.eyebrow {
+  color: var(--color-accent);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 1.7rem;
+}
+
+.summary {
+  color: var(--color-muted);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.4rem;
+}
