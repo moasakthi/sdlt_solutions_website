@@ -6,7 +6,7 @@ type LeaderCardProps = {
   leader: Leader;
 };
 
-/** Styled leadership card with a photo placeholder and LinkedIn action. */
+/** Styled leadership card with a portrait, photo placeholder, and LinkedIn action. */
 export function LeaderCard({ leader }: LeaderCardProps) {
   const linkedInLabel = leader.linkedinUrl
     ? `${leader.name} on LinkedIn`
@@ -16,7 +16,14 @@ export function LeaderCard({ leader }: LeaderCardProps) {
     <article className={styles.card}>
       <div className={styles.photo}>
         {leader.photo ? (
-          <img src={leader.photo} alt={leader.name} />
+          <img
+            src={leader.photo}
+            alt={`${leader.name}, ${leader.role}`}
+            width={900}
+            height={1200}
+            loading="lazy"
+            decoding="async"
+          />
         ) : (
           <div className={styles.placeholder} aria-hidden="true">
             <svg viewBox="0 0 120 140" className={styles.silhouette}>

@@ -1,11 +1,11 @@
 import { Button } from "../components/ui/Button";
 import { Container } from "../components/ui/Container";
-import { usePageTitle } from "../hooks/usePageTitle";
+import { useRouteSeo } from "../hooks/useRouteSeo";
 import styles from "./NotFoundPage.module.css";
 
 /** In-app fallback for unknown routes. */
 export default function NotFoundPage() {
-  usePageTitle("Page not found");
+  useRouteSeo();
 
   return (
     <section className={styles.page}>

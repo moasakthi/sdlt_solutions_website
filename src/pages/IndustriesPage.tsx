@@ -7,11 +7,11 @@ import { CTA } from "../components/ui/CTA";
 import { Grid } from "../components/ui/Grid";
 import { Hero } from "../components/ui/Hero";
 import { Section } from "../components/ui/Section";
-import { usePageTitle } from "../hooks/usePageTitle";
+import { useRouteSeo } from "../hooks/useRouteSeo";
 
 /** Industry listing page. */
 export default function IndustriesPage() {
-  usePageTitle("Industries");
+  useRouteSeo();
 
   return (
     <>

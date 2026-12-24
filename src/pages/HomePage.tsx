@@ -13,12 +13,12 @@ import { CTA } from "../components/ui/CTA";
 import { Grid } from "../components/ui/Grid";
 import { Reveal } from "../components/ui/Reveal";
 import { Section } from "../components/ui/Section";
-import { usePageTitle } from "../hooks/usePageTitle";
+import { useRouteSeo } from "../hooks/useRouteSeo";
 import styles from "./HomePage.module.css";
 
 /** Marketing home page told as a top-to-bottom delivery story. */
 export default function HomePage() {
-  usePageTitle("Home");
+  useRouteSeo();
 
   return (
     <>

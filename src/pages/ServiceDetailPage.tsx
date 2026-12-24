@@ -3,7 +3,7 @@ import { OfferingDetail } from "../components/sections/OfferingDetail";
 import { CTA } from "../components/ui/CTA";
 import { getOfferingBySlug, offeringPages } from "../data/offerings";
 import { getServiceBySlug, services } from "../data/services";
-import { usePageTitle } from "../hooks/usePageTitle";
+import { useRouteSeo } from "../hooks/useRouteSeo";
 import NotFoundPage from "./NotFoundPage";
 
 /** Resolve a core service or a specialist offering from the route slug. */
@@ -26,7 +26,7 @@ export default function ServiceDetailPage() {
   const { slug = "" } = useParams();
   const resolved = getSolutionPage(slug);
 
-  usePageTitle(resolved?.page.name ?? "Page not found");
+  useRouteSeo();
 
   if (!resolved) {
     return <NotFoundPage />;

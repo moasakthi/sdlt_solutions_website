@@ -5,12 +5,12 @@ import { Grid } from "../components/ui/Grid";
 import { Hero } from "../components/ui/Hero";
 import { Reveal } from "../components/ui/Reveal";
 import { Section } from "../components/ui/Section";
-import { usePageTitle } from "../hooks/usePageTitle";
+import { useRouteSeo } from "../hooks/useRouteSeo";
 import styles from "./LeadershipPage.module.css";
 
 /** Leadership page linked from the About dropdown. */
 export default function LeadershipPage() {
-  usePageTitle("Leadership");
+  useRouteSeo();
 
   return (
     <>
@@ -24,7 +24,7 @@ export default function LeadershipPage() {
       <Section
         eyebrow="Team"
         title="Leadership portraits"
-        description="Photo placeholders and LinkedIn marks are ready. Portraits and profile links can be added when they are confirmed."
+        description="Divya Anandraj and Siva Sakthi Velan are shown below. Kavitha’s portrait and each LinkedIn profile link will be added when they are confirmed."
       >
         <Grid columns={3}>
           {leaders.map((leader, index) => (

@@ -5,12 +5,12 @@ import { Card } from "../components/ui/Card";
 import { Grid } from "../components/ui/Grid";
 import { Hero } from "../components/ui/Hero";
 import { Section } from "../components/ui/Section";
-import { usePageTitle } from "../hooks/usePageTitle";
+import { useRouteSeo } from "../hooks/useRouteSeo";
 import styles from "./AboutPage.module.css";
 
 /** Company about page. */
 export default function AboutPage() {
-  usePageTitle("About");
+  useRouteSeo();
 
   return (
     <>

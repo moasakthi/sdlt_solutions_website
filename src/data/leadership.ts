@@ -16,13 +16,15 @@ export const leaders: Leader[] = [
     initials: "DA",
     bio: "Divya leads SDLT Solutions. She owns the company direction, client relationships, and the standard that every engagement starts with a named outcome and a delivery path the team can run.",
     focus: ["Company direction", "Client relationships", "Delivery standard"],
+    photo: "/leadership/divya.jpg",
   },
   {
     name: "Siva Sakthi Velan",
-    role: "Co-Founder & CTO",
+    role: "Co-Founder",
     initials: "SV",
     bio: "Siva leads technology and delivery architecture. He owns the engineering approach across AI & Data, Forward Deployed Engineering, and Cloud, and the handover that leaves a system the client team can operate.",
     focus: ["Technology", "Delivery architecture", "Handover"],
+    photo: "/leadership/siva.jpg",
   },
   {
     name: "Kavitha",

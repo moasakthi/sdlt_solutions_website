@@ -1,4 +1,5 @@
 import { Outlet, useLocation } from "react-router-dom";
+import { useAnalyticsPageView } from "../../hooks/useAnalyticsPageView";
 import { useScrollToTop } from "../../hooks/useScrollToTop";
 import { Footer } from "./Footer";
 import { Header } from "./Header";
@@ -8,6 +9,7 @@ import styles from "./PageLayout.module.css";
 export function PageLayout() {
   const { pathname } = useLocation();
   useScrollToTop();
+  useAnalyticsPageView();
 
   return (
     <div className={styles.layout}>

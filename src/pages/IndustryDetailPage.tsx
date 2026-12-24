@@ -5,7 +5,7 @@ import { CTA } from "../components/ui/CTA";
 import { Chip } from "../components/ui/Chip";
 import { Hero } from "../components/ui/Hero";
 import { Section } from "../components/ui/Section";
-import { usePageTitle } from "../hooks/usePageTitle";
+import { useRouteSeo } from "../hooks/useRouteSeo";
 import NotFoundPage from "./NotFoundPage";
 import styles from "./IndustryDetailPage.module.css";
 
@@ -14,7 +14,7 @@ export default function IndustryDetailPage() {
   const { slug = "" } = useParams();
   const industry = getIndustryBySlug(slug);
 
-  usePageTitle(industry?.name ?? "Page not found");
+  useRouteSeo();
 
   if (!industry) {
     return <NotFoundPage />;

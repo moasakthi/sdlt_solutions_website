@@ -7,12 +7,12 @@ import {
 } from "../data/site";
 import { Button } from "../components/ui/Button";
 import { Container } from "../components/ui/Container";
-import { usePageTitle } from "../hooks/usePageTitle";
+import { useRouteSeo } from "../hooks/useRouteSeo";
 import styles from "./ContactPage.module.css";
 
 /** Contact page using mailto, phone, and WhatsApp. No backend form. */
 export default function ContactPage() {
-  usePageTitle("Contact");
+  useRouteSeo();
 
   return (
     <section className={styles.page}>

@@ -10,7 +10,7 @@ import { CTA } from "../components/ui/CTA";
 import { Grid } from "../components/ui/Grid";
 import { Hero } from "../components/ui/Hero";
 import { Section } from "../components/ui/Section";
-import { usePageTitle } from "../hooks/usePageTitle";
+import { useRouteSeo } from "../hooks/useRouteSeo";
 import styles from "./InsightsPage.module.css";
 
 const filters: Array<{ label: string; value?: InsightType }> = [
@@ -28,7 +28,7 @@ export default function InsightsPage() {
   const items = getInsightsByType(type);
   const copy = getInsightListingCopy(type);
 
-  usePageTitle(copy.pageTitle);
+  useRouteSeo();
 
   return (
     <>

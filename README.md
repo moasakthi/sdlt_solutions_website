@@ -33,7 +33,14 @@ npm run preview
    - `www` `CNAME`: `moasakthi.github.io`
 4. Enable Enforce HTTPS after DNS resolves.
 
-Deep links use `public/404.html` plus a restore script in `index.html`, because GitHub Pages cannot rewrite SPA routes.
+Deep links use `public/404.html` plus a restore script in `index.html`, because GitHub Pages cannot rewrite SPA routes. The production build also writes a static `index.html` for each public route, plus `sitemap.xml` and `robots.txt`, so crawlers receive a 200 response and unique titles.
+
+## Analytics and SEO
+
+- Google Tag Manager container: `VITE_GTM_ID` (`GTM-KRTRLS3L`)
+- Add GA4 or other tags inside that GTM container
+- In GTM, add a Custom Event trigger for `page_view` so React Router navigations are recorded
+- Submit `https://sdltsolutions.com/sitemap.xml` in Google Search Console
 
 ## Contact placeholders
 

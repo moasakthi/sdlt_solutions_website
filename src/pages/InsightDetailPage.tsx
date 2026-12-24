@@ -3,7 +3,7 @@ import { getInsightBySlug, insightTypeLabels } from "../data/insights";
 import { CTA } from "../components/ui/CTA";
 import { Hero } from "../components/ui/Hero";
 import { Section } from "../components/ui/Section";
-import { usePageTitle } from "../hooks/usePageTitle";
+import { useRouteSeo } from "../hooks/useRouteSeo";
 import NotFoundPage from "./NotFoundPage";
 import styles from "./InsightDetailPage.module.css";
 
@@ -12,7 +12,7 @@ export default function InsightDetailPage() {
   const { slug = "" } = useParams();
   const insight = getInsightBySlug(slug);
 
-  usePageTitle(insight?.title ?? "Page not found");
+  useRouteSeo();
 
   if (!insight) {
     return <NotFoundPage />;

@@ -1,12 +1,12 @@
 import { siteConfig } from "../data/site";
 import { Hero } from "../components/ui/Hero";
 import { Section } from "../components/ui/Section";
-import { usePageTitle } from "../hooks/usePageTitle";
+import { useRouteSeo } from "../hooks/useRouteSeo";
 import styles from "./PrivacyPage.module.css";
 
 /** Static privacy note for a site with no backend forms. */
 export default function PrivacyPage() {
-  usePageTitle("Privacy");
+  useRouteSeo();
 
   return (
     <>
@@ -22,8 +22,13 @@ export default function PrivacyPage() {
             the details you share only to respond to your enquiry.
           </p>
           <p>
-            This site does not run accounts, advertising cookies, or a backend
-            form. Theme preference is stored in the browser.
+            This site does not run accounts or a backend form. Theme preference
+            is stored in the browser.
+          </p>
+          <p>
+            Google Tag Manager is used to load measurement tags for this
+            website. Those tags may set cookies or collect usage data such as
+            pages visited, depending on the tags configured in the container.
           </p>
           <p>
             This site may be hosted on GitHub Pages. Standard hosting logs may be
