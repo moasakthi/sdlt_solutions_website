@@ -1,0 +1,134 @@
+.card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 194, 158, 0.45);
+}
+
+.photo {
+  position: relative;
+  aspect-ratio: 4 / 4.4;
+  background:
+    radial-gradient(circle at 50% 20%, rgba(0, 194, 158, 0.22), transparent 42%),
+    linear-gradient(180deg, #1a2631 0%, #243646 100%);
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.placeholder {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  color: #d7e2ea;
+}
+
+.silhouette {
+  width: 46%;
+  fill: rgba(244, 247, 249, 0.16);
+}
+
+.initials {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  display: grid;
+  place-items: center;
+  min-width: 42px;
+  height: 42px;
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  background: rgba(0, 194, 158, 0.18);
+  color: #00e5bc;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.photoLabel {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  color: #94a3b8;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.body {
+  display: grid;
+  align-content: start;
+  gap: 0.7rem;
+  padding: 1.35rem 1.35rem 1.45rem;
+}
+
+.role {
+  color: var(--color-accent);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.body h3 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.bio {
+  color: var(--color-muted);
+}
+
+.focus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.focus li {
+  padding: 0.32rem 0.7rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-text);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.actions {
+  margin-top: 0.4rem;
+}
+
+.linkedin {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 40px;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-text);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+a.linkedin:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}

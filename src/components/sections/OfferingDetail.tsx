@@ -1,7 +1,9 @@
 import { Link } from "react-router-dom";
+import type { Story } from "../../data/stories";
 import { Chip } from "../ui/Chip";
 import { Hero } from "../ui/Hero";
 import { Section } from "../ui/Section";
+import { StoryGrid } from "./StoryGrid";
 import styles from "./OfferingDetail.module.css";
 
 type RelatedLink = {
@@ -23,9 +25,11 @@ type OfferingDetailProps = {
   outcomes: string[];
   relatedTitle: string;
   related: RelatedLink[];
+  startNote?: string;
+  stories?: Story[];
 };
 
-/** Story layout for product and service detail pages. */
+/** Story layout for service detail pages. */
 export function OfferingDetail({
   eyebrow,
   title,
@@ -40,6 +44,8 @@ export function OfferingDetail({
   outcomes,
   relatedTitle,
   related,
+  startNote,
+  stories,
 }: OfferingDetailProps) {
   return (
     <>
@@ -79,6 +85,21 @@ export function OfferingDetail({
           ))}
         </ol>
       </Section>
+      {startNote ? (
+        <Section title="Where this work starts">
+          <p className={styles.note}>{startNote}</p>
+        </Section>
+      ) : null}
+      {stories?.length ? (
+        <Section
+          eyebrow="Stories"
+          title="Operating situations this work is built for"
+          description="Illustrative stories from delivery. No client names and no invented results."
+          tone="surface"
+        >
+          <StoryGrid stories={stories} />
+        </Section>
+      ) : null}
       <Section title={relatedTitle}>
         <div className={styles.related}>
           {related.map((item) => (

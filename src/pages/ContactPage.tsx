@@ -1,3 +1,4 @@
+import { contactBring } from "../data/pages";
 import {
   getEmailHref,
   getPhoneHref,
@@ -18,11 +19,19 @@ export default function ContactPage() {
       <Container className={styles.layout}>
         <div>
           <p className={styles.eyebrow}>Contact</p>
-          <h1>Tell us what you want to build.</h1>
+          <h1>Book a free discovery call.</h1>
           <p className={styles.lead}>
-            Use email for a brief, phone if you want to talk it through, or
-            WhatsApp for a first conversation.
+            Tell us the operational challenge, the systems already in play, and
+            the result you want. Use email, phone, or WhatsApp to start.
           </p>
+          <div className={styles.bring}>
+            <p className={styles.label}>What to bring</p>
+            <ul>
+              {contactBring.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
         </div>
         <div className={styles.channels}>
           <article>

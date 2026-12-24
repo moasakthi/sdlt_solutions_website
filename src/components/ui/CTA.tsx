@@ -1,5 +1,6 @@
 import { Button } from "./Button";
 import { Container } from "./Container";
+import { Reveal } from "./Reveal";
 import styles from "./CTA.module.css";
 
 type CTAProps = {
@@ -14,11 +15,15 @@ export function CTA({ title, description, primaryLabel, primaryTo }: CTAProps) {
   return (
     <section className={styles.cta}>
       <Container className={styles.inner}>
-        <div>
-          <h2>{title}</h2>
-          <p>{description}</p>
-        </div>
-        <Button to={primaryTo}>{primaryLabel}</Button>
+        <Reveal>
+          <div>
+            <h2>{title}</h2>
+            <p>{description}</p>
+          </div>
+        </Reveal>
+        <Reveal delay={80}>
+          <Button to={primaryTo}>{primaryLabel}</Button>
+        </Reveal>
       </Container>
     </section>
   );

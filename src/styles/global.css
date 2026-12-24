@@ -47,7 +47,7 @@ h1,
 h2,
 h3 {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: -0.03em;
 }
 
@@ -62,10 +62,16 @@ h3 {
   z-index: 100;
   padding: 0.6rem 0.9rem;
   background: var(--color-accent);
-  color: #ffffff;
+  color: var(--color-on-accent);
   border-radius: var(--radius-sm);
 }
 
 .skip-link:focus {
   top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

@@ -1,47 +1,12 @@
+import { methodSteps, trustPillars, values } from "../data/content";
+import { aboutStory } from "../data/pages";
 import { CTA } from "../components/ui/CTA";
+import { Card } from "../components/ui/Card";
+import { Grid } from "../components/ui/Grid";
 import { Hero } from "../components/ui/Hero";
 import { Section } from "../components/ui/Section";
 import { usePageTitle } from "../hooks/usePageTitle";
 import styles from "./AboutPage.module.css";
-
-const beliefs = [
-  {
-    title: "Start from the domain",
-    description:
-      "The business language comes first. Products, agents, data, and cloud are chosen around that model.",
-  },
-  {
-    title: "Keep people accountable",
-    description:
-      "AI is useful when review, ownership, and the cost of a wrong decision stay visible.",
-  },
-  {
-    title: "Ship something operable",
-    description:
-      "A pilot only counts if the team can run it, judge it, and improve it after launch.",
-  },
-];
-
-const timeline = [
-  {
-    step: "01",
-    title: "Product conversation",
-    description:
-      "We look at fit, rollout, and how Human-in-the-Loop or a domain accelerator would sit in your environment.",
-  },
-  {
-    step: "02",
-    title: "Service conversation",
-    description:
-      "We scope the delivery plan and the systems to connect across AI, data, applications, and cloud.",
-  },
-  {
-    step: "03",
-    title: "Joined-up engagement",
-    description:
-      "When both are needed, the product and the delivery work share one outcome and one operating rhythm.",
-  },
-];
 
 /** Company about page. */
 export default function AboutPage() {
@@ -51,42 +16,64 @@ export default function AboutPage() {
     <>
       <Hero
         eyebrow="About"
-        title="A studio for agent products and the systems around them."
-        description="SDLT Solutions helps organizations design AI agents, data platforms, applications, and cloud foundations with a practical delivery stance."
-        primaryCta={{ label: "Work with us", to: "/contact" }}
+        title={aboutStory.title}
+        description={aboutStory.description}
+        primaryCta={{ label: "Get Started", to: "/contact" }}
+        secondaryCta={{ label: "Leadership", to: "/about/leadership" }}
       />
       <Section
+        id="why-sdlt"
         eyebrow="Stance"
         title="What we believe"
-        description="Every engagement starts with the outcome, the domain, and the constraints. From there we recommend a product, a service, or both."
+        description="Every engagement starts with the outcome, the operating constraints, and a delivery path the team can actually run."
         tone="surface"
       >
-        <div className={styles.beliefs}>
-          {beliefs.map((belief) => (
-            <article key={belief.title} className={styles.belief}>
-              <h3>{belief.title}</h3>
-              <p>{belief.description}</p>
-            </article>
+        <Grid columns={3}>
+          {values.map((item) => (
+            <Card key={item.title} title={item.title} description={item.description} />
           ))}
-        </div>
+        </Grid>
       </Section>
-      <Section eyebrow="Engagement" title="How a conversation becomes work">
+      <Section
+        eyebrow="Trust"
+        title="Built so your team can keep running it"
+        description="Trust comes from ownership, human accountability, a real handover, and interfaces people can actually use."
+      >
+        <Grid columns={2}>
+          {trustPillars.map((item) => (
+            <Card
+              key={item.title}
+              icon={item.icon}
+              title={item.title}
+              description={item.description}
+            />
+          ))}
+        </Grid>
+      </Section>
+      <Section
+        id="methodology"
+        eyebrow="Methodology"
+        title="From Idea to Intelligent Launch"
+        description="The same five-step path is used across AI & Data, Forward Deployed Engineering, and Cloud. Each step leaves something the team can inspect."
+        tone="surface"
+      >
         <ol className={styles.timeline}>
-          {timeline.map((item) => (
+          {methodSteps.map((item) => (
             <li key={item.step}>
               <span>{item.step}</span>
               <div>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>
+                <p className={styles.outcome}>{item.outcome}</p>
               </div>
             </li>
           ))}
         </ol>
       </Section>
       <CTA
-        title="Want to talk through a use case?"
-        description="Reach out by email, phone, or WhatsApp and we will take it from there."
-        primaryLabel="Contact SDLT"
+        title="Ready to Build What’s Next?"
+        description="Let’s turn your biggest operational challenge into your sharpest competitive edge."
+        primaryLabel="Book a Free Discovery Call"
         primaryTo="/contact"
       />
     </>

@@ -1,13 +1,16 @@
 import { useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
-import { navLinks, siteConfig } from "../../data/site";
+import { navItems } from "../../data/navigation";
+import { siteConfig } from "../../data/site";
 import { useLockBodyScroll } from "../../hooks/useLockBodyScroll";
 import { Button } from "../ui/Button";
 import { Container } from "../ui/Container";
-import { Wordmark } from "../ui/Wordmark";
+import { Logo } from "../ui/Logo";
+import { ThemeToggle } from "../ui/ThemeToggle";
+import { NavDropdown } from "./NavDropdown";
 import styles from "./Header.module.css";
 
-/** Site header with desktop nav and a mobile menu. */
+/** Site header with dropdown navigation, theme toggle, and a mobile menu. */
 export function Header() {
   const { pathname } = useLocation();
   const [menuPath, setMenuPath] = useState<string | null>(null);
@@ -27,26 +30,19 @@ export function Header() {
           aria-label={`${siteConfig.name} home`}
           onClick={closeMenu}
         >
-          <Wordmark />
+          <Logo />
         </NavLink>
 
         <nav className={styles.desktopNav} aria-label="Primary">
-          {navLinks.map((link) => (
-            <NavLink
-              key={link.to}
-              to={link.to}
-              className={({ isActive }) =>
-                [styles.navLink, isActive ? styles.active : ""].filter(Boolean).join(" ")
-              }
-            >
-              {link.label}
-            </NavLink>
+          {navItems.map((item) => (
+            <NavDropdown key={item.label} item={item} />
           ))}
         </nav>
 
         <div className={styles.actions}>
+          <ThemeToggle />
           <Button to="/contact" className={styles.cta}>
-            Talk to us
+            Get Started
           </Button>
           <button
             className={styles.menuButton}
@@ -62,15 +58,13 @@ export function Header() {
 
       {menuOpen ? (
         <nav id="mobile-nav" className={styles.mobileNav} aria-label="Mobile">
-          {navLinks.map((link) => (
-            <NavLink
-              key={link.to}
-              to={link.to}
-              className={styles.mobileLink}
-              onClick={closeMenu}
-            >
-              {link.label}
-            </NavLink>
+          {navItems.map((item) => (
+            <NavDropdown
+              key={item.label}
+              item={item}
+              variant="mobile"
+              onNavigate={closeMenu}
+            />
           ))}
         </nav>
       ) : null}

@@ -24,11 +24,20 @@
 
 .primary {
   background: var(--color-accent);
-  color: #ffffff;
+  color: var(--color-on-accent);
 }
 
 .primary:hover {
   background: var(--color-accent-hover);
+  box-shadow: 0 10px 24px rgba(0, 194, 158, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .button:hover {
+    transform: none;
+    transition: none;
+  }
 }
 
 .secondary {

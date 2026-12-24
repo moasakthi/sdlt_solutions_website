@@ -1,0 +1,146 @@
+.journey {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.journey::before {
+  content: "";
+  position: absolute;
+  top: 1.55rem;
+  left: 6%;
+  right: 6%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-accent), rgba(0, 194, 158, 0.15));
+  transform-origin: left center;
+  animation: drawLine 1.4s ease both;
+}
+
+.card {
+  position: relative;
+  height: 100%;
+  padding: 0.2rem 0.2rem 0;
+}
+
+.marker {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.9rem;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.titleRow h3 {
+  margin: 0;
+  font-size: 1.12rem;
+}
+
+.titleRow svg {
+  flex: 0 0 auto;
+  color: var(--color-muted);
+  transition: color 0.3s ease;
+}
+
+.marker span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 999px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+.active .marker span {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-on-accent);
+  transform: scale(1.06);
+}
+
+.active .titleRow svg {
+  color: var(--color-accent);
+}
+
+.card p {
+  color: var(--color-muted);
+}
+
+.outcome {
+  margin-top: 0.8rem;
+  color: var(--color-text) !important;
+  font-weight: 700;
+}
+
+@keyframes drawLine {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (max-width: 1100px) {
+  .journey {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .journey::before {
+    top: 0.4rem;
+    bottom: 0.4rem;
+    left: 1.05rem;
+    right: auto;
+    width: 2px;
+    height: auto;
+    background: linear-gradient(180deg, var(--color-accent), rgba(0, 194, 158, 0.15));
+    transform-origin: top center;
+    animation-name: drawLineVertical;
+  }
+
+  .card {
+    padding-left: 3.2rem;
+  }
+
+  .marker {
+    position: absolute;
+    left: 0;
+    top: 0.15rem;
+    margin: 0;
+  }
+}
+
+@keyframes drawLineVertical {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .journey::before,
+  .marker span,
+  .titleRow svg,
+  .active .marker span {
+    animation: none;
+    transition: none;
+    transform: none;
+  }
+}

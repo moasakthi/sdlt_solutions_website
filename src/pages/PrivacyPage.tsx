@@ -22,6 +22,10 @@ export default function PrivacyPage() {
             the details you share only to respond to your enquiry.
           </p>
           <p>
+            This site does not run accounts, advertising cookies, or a backend
+            form. Theme preference is stored in the browser.
+          </p>
+          <p>
             This site may be hosted on GitHub Pages. Standard hosting logs may be
             processed by the hosting provider as part of delivering the website.
           </p>

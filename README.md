@@ -1,6 +1,6 @@
 # SDLT Solutions Website
 
-Static React marketing site for [SDLT Solutions](https://sdltsolutions.com).
+Static React marketing site for [SDLT Solutions](https://sdltsolutions.com). The public site currently presents services only: AI & Data, Forward Deployed Engineering, and Cloud.
 
 ## Branch model
 

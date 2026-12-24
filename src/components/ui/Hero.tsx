@@ -10,7 +10,7 @@ type HeroProps = {
   secondaryCta?: { label: string; to: string };
 };
 
-/** Interior page hero with editorial type on a dark field. */
+/** Interior page hero on the brand navy field. */
 export function Hero({
   eyebrow,
   title,
@@ -28,7 +28,7 @@ export function Hero({
           <div className={styles.actions}>
             {primaryCta ? <Button to={primaryCta.to}>{primaryCta.label}</Button> : null}
             {secondaryCta ? (
-              <Button to={secondaryCta.to} variant="secondary">
+              <Button to={secondaryCta.to} variant="secondary" className={styles.secondary}>
                 {secondaryCta.label}
               </Button>
             ) : null}
