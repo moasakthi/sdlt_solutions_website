@@ -1,4 +1,5 @@
 import { leaders } from "../data/leadership";
+import { siteConfig } from "../data/site";
 import { getCanonicalUrl, seoSite, type SeoPage } from "./catalog";
 
 type JsonLd = Record<string, unknown>;
@@ -11,7 +12,7 @@ function organizationNode(): JsonLd {
     url: seoSite.url,
     logo: `${seoSite.url}/brand/logo-dark.png`,
     image: `${seoSite.url}${seoSite.image}`,
-    email: "hello@sdltsolutions.com",
+    email: siteConfig.email,
     description:
       "SDLT Solutions designs and ships AI and data systems, Forward Deployed Engineering, and cloud on AWS, Azure, and GCP.",
   };
@@ -113,6 +114,8 @@ export function buildJsonLd(page: SeoPage): JsonLd {
           name: leader.name,
           jobTitle: leader.role,
           worksFor: { "@id": `${seoSite.url}/#organization` },
+          ...(leader.linkedinUrl ? { sameAs: [leader.linkedinUrl] } : {}),
+          ...(leader.photo ? { image: `${seoSite.url}${leader.photo}` } : {}),
         },
       })),
     });

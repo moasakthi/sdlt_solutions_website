@@ -17,6 +17,7 @@ export const leaders: Leader[] = [
     bio: "Divya leads SDLT Solutions. She owns the company direction, client relationships, and the standard that every engagement starts with a named outcome and a delivery path the team can run.",
     focus: ["Company direction", "Client relationships", "Delivery standard"],
     photo: "/leadership/divya.jpg",
+    linkedinUrl: "https://www.linkedin.com/in/divya-anandraj/",
   },
   {
     name: "Siva Sakthi Velan",

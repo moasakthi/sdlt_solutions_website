@@ -170,7 +170,7 @@ export const insights: Insight[] = [
     body: [
       "SDLT Solutions has launched a new company website for sdltsolutions.com. The site introduces the current offer: AI & Data, Forward Deployed Engineering, and Cloud on AWS, Azure, and GCP.",
       "Visitors can explore industry pages, read short insights, and start a discovery conversation by email, phone, or WhatsApp.",
-      "The site is a static marketing experience. Contact details remain placeholders until the public channels are confirmed.",
+      "The site is a static marketing experience. Enquiries can start at divya@sdltsolutions.com. Phone and WhatsApp details will be published when those channels are confirmed.",
     ],
   },
   {
@@ -194,7 +194,7 @@ export const insights: Insight[] = [
     body: [
       "A useful first conversation names the work as it happens today. Which queue, report, or platform is slow? Who owns the decision? Which systems already hold the facts?",
       "SDLT uses that context to recommend a solution path across AI & Data, Forward Deployed Engineering, Cloud, or a joined-up programme.",
-      "Contact remains email, phone, or WhatsApp. Public contact details stay placeholders until the live channels are confirmed.",
+      "Start by email at divya@sdltsolutions.com. Phone and WhatsApp will be published when those channels are confirmed.",
     ],
   },
 ];

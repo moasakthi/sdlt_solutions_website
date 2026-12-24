@@ -24,7 +24,7 @@ export default function LeadershipPage() {
       <Section
         eyebrow="Team"
         title="Leadership portraits"
-        description="Divya Anandraj and Siva Sakthi Velan are shown below. Kavitha’s portrait and each LinkedIn profile link will be added when they are confirmed."
+        description="Divya Anandraj and Siva Sakthi Velan are shown below. Kavitha’s portrait, and LinkedIn links for Siva and Kavitha, will be added when they are confirmed."
       >
         <Grid columns={3}>
           {leaders.map((leader, index) => (
@@ -34,7 +34,7 @@ export default function LeadershipPage() {
           ))}
         </Grid>
         <p className={styles.note}>
-          LinkedIn icons stay in place until each profile URL is confirmed.
+          Divya’s LinkedIn profile is linked. Other profile URLs will be added when they are confirmed.
         </p>
       </Section>
       <CTA

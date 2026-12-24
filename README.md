@@ -42,10 +42,9 @@ Deep links use `public/404.html` plus a restore script in `index.html`, because 
 - In GTM, add a Custom Event trigger for `page_view` so React Router navigations are recorded
 - Submit `https://sdltsolutions.com/sitemap.xml` in Google Search Console
 
-## Contact placeholders
+## Contact details
 
-Update `.env` / `.env.example`:
+Public email is `VITE_CONTACT_EMAIL` (`divya@sdltsolutions.com`). Update `.env` / `.env.example` when these remaining placeholders are confirmed:
 
-- `VITE_CONTACT_EMAIL`
 - `VITE_PHONE`
 - `VITE_WHATSAPP`

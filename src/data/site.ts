@@ -1,9 +1,9 @@
-/** Public site settings. Contact values come from env placeholders until replaced. */
+/** Public site settings. Phone, WhatsApp, and location stay placeholders until confirmed. */
 export const siteConfig = {
   name: "SDLT Solutions",
   tagline: "Intelligence, Engineered for Impact.",
   url: import.meta.env.VITE_SITE_URL || "https://sdltsolutions.com",
-  email: import.meta.env.VITE_CONTACT_EMAIL || "hello@sdltsolutions.com",
+  email: import.meta.env.VITE_CONTACT_EMAIL || "divya@sdltsolutions.com",
   phone: import.meta.env.VITE_PHONE || "+00 00000 00000",
   whatsapp: import.meta.env.VITE_WHATSAPP || "0000000000",
   location: "Location placeholder",
