@@ -1,0 +1,1 @@
+import{f as e}from"./index-DVDUhS7m.js";var t={grid:`_grid_1f1qd_1`,cols2:`_cols2_1f1qd_6`,cols3:`_cols3_1f1qd_10`,cols4:`_cols4_1f1qd_14`},n=e();function r({children:e,columns:r=3}){return n.jsx(`div`,{className:[t.grid,t[`cols${r}`]].join(` `),children:e})}export{r as t};

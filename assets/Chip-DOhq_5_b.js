@@ -1,0 +1,1 @@
+import{f as e}from"./index-DVDUhS7m.js";var t={chip:`_chip_sk6ml_1`},n=e();function r({label:e}){return n.jsx(`span`,{className:t.chip,children:e})}export{r as t};
