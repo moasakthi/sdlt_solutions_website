@@ -63,7 +63,7 @@
     {
       "path": "/industries",
       "title": "Industries | SDLT Solutions",
-      "description": "AI, engineering, and cloud delivery for financial services, healthcare, retail, manufacturing, logistics, and technology teams that need systems they can run.",
+      "description": "AI, engineering, and cloud delivery for financial services, healthcare, retail, manufacturing, logistics, technology, and telecom teams that need systems they can run.",
       "ogType": "website",
       "sitemap": true
     },
@@ -106,6 +106,13 @@
       "path": "/industries/technology",
       "title": "Technology Product Delivery | SDLT Solutions",
       "description": "Product engineering, data platforms, and cloud operations for software companies that need extra delivery capacity and systems they can own.",
+      "ogType": "website",
+      "sitemap": true
+    },
+    {
+      "path": "/industries/telecom",
+      "title": "Telecom AI and Operations | SDLT Solutions",
+      "description": "Domain-aware AI, data paths, and cloud delivery for telecom operators that need care, NOC, and field assistants to work inside live systems.",
       "ogType": "website",
       "sitemap": true
     },

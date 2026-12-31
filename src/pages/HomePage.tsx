@@ -105,7 +105,7 @@ export default function HomePage() {
       <Section
         eyebrow="Industries"
         title="Delivery shaped around the operating context"
-        description="The same methods are applied differently in financial services, healthcare, retail, manufacturing, logistics, and technology teams."
+        description="The same methods are applied differently in financial services, healthcare, retail, manufacturing, logistics, technology, and telecom teams."
         tone="surface"
       >
         <Grid columns={3}>

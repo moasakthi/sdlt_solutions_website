@@ -8,7 +8,7 @@ export const solutionsListing = {
 export const industriesListing = {
   title: "The same methods, applied to the operating context.",
   description:
-    "Financial services, healthcare, retail, manufacturing, logistics, and technology teams share a need for systems that can go live and stay owned. The constraint changes by industry. The delivery path stays inspectable.",
+    "Financial services, healthcare, retail, manufacturing, logistics, technology, and telecom teams share a need for systems that can go live and stay owned. The constraint changes by industry. The delivery path stays inspectable.",
 };
 
 export const aboutStory = {

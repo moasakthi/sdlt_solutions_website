@@ -1,5 +1,13 @@
 import type { Story } from "./stories";
 
+export type FeaturedArticle = {
+  eyebrow: string;
+  title: string;
+  summary: string;
+  href: string;
+  published: string;
+};
+
 export type Industry = {
   slug: string;
   name: string;
@@ -12,6 +20,7 @@ export type Industry = {
   techniques: string[];
   firstConversation: string;
   stories: Story[];
+  featuredArticle?: FeaturedArticle;
 };
 
 /** Industry pages linked from the Industries dropdown. */
@@ -306,6 +315,67 @@ export const industries: Industry[] = [
           "SDLT puts landing-zone practice, monitoring, and a runbook in the hands of the platform team.",
       },
     ],
+  },
+  {
+    slug: "telecom",
+    name: "Telecom",
+    summary:
+      "Domain-aware AI, data paths, and cloud delivery for operators that need assistants to work inside live OSS, BSS, and care workflows.",
+    description:
+      "Telecom teams manage subscriber care, network operations, and field work across fragmented systems. We help move AI from a promising demo into a supervised assistant that can read the live context and leave a person accountable for the next action.",
+    challenges: [
+      "Subscriber, billing, fault, and playbook context sitting in separate systems",
+      "Care and NOC teams losing time to repetitive lookups",
+      "Generic assistants that break down on telecom terminology and multi-step diagnostics",
+    ],
+    approach:
+      "We start with one high-friction telecom workflow, connect the approved sources, and ship a grounded assistant with evaluation, guardrails, and a named owner.",
+    solutions: ["AI & Data", "Forward Deployed Engineering", "Cloud"],
+    useCases: [
+      "Customer care copilot",
+      "NOC and network operations assistant",
+      "Field and technical ops support",
+      "Moving a telecom AI proof of concept into production",
+    ],
+    techniques: [
+      "Grounded retrieval across OSS and BSS",
+      "Human-reviewed assistant workflows",
+      "Cloud deployment with operator data control",
+    ],
+    firstConversation:
+      "Which care, NOC, or field workflow still depends on swivel-chair lookups, and who remains accountable for the answer?",
+    stories: [
+      {
+        title: "A care agent rebuilds the subscriber story by hand",
+        situation:
+          "Plan, billing, outage, and ticket history sit in different screens.",
+        response:
+          "SDLT builds a care assistant that gathers the approved context and leaves the agent accountable for the reply.",
+      },
+      {
+        title: "A NOC queue fills with alarms and scattered runbooks",
+        situation:
+          "Engineers spend the first minutes of an incident finding the right playbook.",
+        response:
+          "SDLT connects alarm context to the approved runbook and keeps a person in the triage decision.",
+      },
+      {
+        title: "A telecom AI demo never reaches the live stack",
+        situation:
+          "The proof of concept works in a workshop and then meets OSS, BSS, and policy constraints.",
+        response:
+          "SDLT scopes one production workflow, wires the integrations, and hands over a system the operator team can run.",
+      },
+    ],
+    featuredArticle: {
+      eyebrow: "LinkedIn article",
+      title:
+        "Moving Telecom AI from Proof-of-Concept to Production: Inside the Telecom AI Assistant Accelerator",
+      summary:
+        "Why off-the-shelf chatbots fail in telecom, and how an accelerator-led engineering approach helps operators take a domain-aware assistant into production.",
+      href: "https://www.linkedin.com/pulse/moving-telecom-ai-from-proof-of-concept-production-inside-ybocc",
+      published: "31 Dec 2026",
+    },
   },
 ];
 

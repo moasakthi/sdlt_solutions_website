@@ -35,6 +35,7 @@ export const navItems: NavItem[] = [
       { label: "Manufacturing", to: "/industries/manufacturing" },
       { label: "Logistics", to: "/industries/logistics" },
       { label: "Technology", to: "/industries/technology" },
+      { label: "Telecom", to: "/industries/telecom" },
     ],
   },
   {

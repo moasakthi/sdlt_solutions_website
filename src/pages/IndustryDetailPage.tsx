@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import { getIndustryBySlug } from "../data/industries";
+import { FeaturedArticle } from "../components/sections/FeaturedArticle";
 import { StoryGrid } from "../components/sections/StoryGrid";
 import { CTA } from "../components/ui/CTA";
 import { Chip } from "../components/ui/Chip";
@@ -46,6 +47,15 @@ export default function IndustryDetailPage() {
           ))}
         </div>
       </Section>
+      {industry.featuredArticle ? (
+        <Section
+          eyebrow="Use case article"
+          title="From proof of concept to production"
+          description="A published SDLT Solutions article on taking this industry use case into live operations."
+        >
+          <FeaturedArticle article={industry.featuredArticle} />
+        </Section>
+      ) : null}
       <Section title="Techniques">
         <div className={styles.chips}>
           {industry.techniques.map((technique) => (

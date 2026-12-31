@@ -67,6 +67,7 @@ function labelForSegment(segment: string) {
     leadership: "Leadership",
     contact: "Contact",
     privacy: "Privacy",
+    telecom: "Telecom",
   };
 
   return labels[segment] ?? segment;
